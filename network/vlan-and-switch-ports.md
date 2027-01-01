@@ -37,7 +37,11 @@ This document details the Layer 2/3 VLAN architecture and physical switch port a
 |---|---|---|---|
 | `3` | `PVE3` (Proxmox Host) | Access | `30U` |
 | `4` | **`PVE4` (Proxmox Host + DMZ VM)** | **Hybrid** | **`30U` (Host Mgmt), `40T` (DMZ Guest)** |
-| `5`–`9` | `PVE5`–`PVE9` (Proxmox Hosts, 1:1 per port) | Access | `30U` |
+| `5` | `PVE5` (Proxmox Host) | Access | `30U` |
+| `6` | `PVE6` (Proxmox Host) | Access | `30U` |
+| `7` | `PVE7` (Proxmox Host) | Access | `30U` |
+| `8` | `PVE8` (Proxmox Host) | Access | `30U` |
+| `9` | `PVE9` (Proxmox Host) | Access | `30U` |
 | `14` | Ruckus AP (`AP1`) | Access | `30U` |
 | `15` | Downlink to Desk Netgear Switch (`Port 5`) | Trunk | `10T, 20T, 30T, 40T, 50T, 99T` |
 | `18` | Admin Workstation | Access | `20U` |
